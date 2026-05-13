@@ -1,1 +1,0 @@
- C:\\Users\\divya\\OneDrive\\Desktop\\OCR-Scanner-App-main\\OCR-Scanner-App-main\\.dart_tool\\flutter_build\\52dc49fd060daa5dc5f3c219dedc94b2\\native_assets.json: 

@@ -6,3 +6,23 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Android
+android/.gradle/
+android/local.properties
+
+# iOS
+ios/Pods/
+
+# IDE
+.idea/
+.vscode/
+
+# Misc
+*.log
