@@ -1,0 +1,6 @@
+{
+  "name": "OCR Scanner App",
+  "description": "Production-quality Flutter scanner for Cards and Bank Passbooks with local OCR and manual parsing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["OCR", "In-device Parsing", "Material 3 UI"]
+}
